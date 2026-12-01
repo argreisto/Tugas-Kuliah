@@ -20,4 +20,4 @@ Tugas latihan Machine Learning tentang Latihan SKLearn K-Means, Studi Kasus Clus
 
 4. Buka file latihan clustering dan PCA.ipynb menggunakan Jupyter Notebook.
 5. Jalankan setiap cell untuk melihat proses dan hasil pengerjaan.
-6. 
+ 
